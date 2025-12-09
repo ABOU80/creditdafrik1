@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Crédit d’Afrik & Investissement - Services</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<script>
+function eligibiliteOui() {
+    // Redirection vers la page contact
+    window.location.href = "contact.html";
+}
+
+function eligibiliteNon() {
+    // Afficher un message si NON
+    document.getElementById("eligibilite-message").innerHTML = 
+        "Veuillez nous contacter lorsque vous serez éligible.";
+}
+</script>
+<body>
+
+<header>
+    <img src="images/logo.png" alt="Logo Crédit d’Afrik" style="width:120px; margin-right:15px;">
+    <div>
+        <h1>CRÉDIT D’AFRIK & INVESTISSEMENT</h1>
+        <p>Investir aujourd’hui, sécuriser demain</p>
+    </div>
+</header>
+
+<nav>
+    <div class="dropdown">
+        <span class="dropbtn"><a href="index.html">Accueil</a></span>
+    </div>
+    <div class="dropdown">
+        <span class="dropbtn"><a href="services.html">Services</a></span>
+    </div>
+    <div class="dropdown">
+        <span class="dropbtn"><a href="contact.html">Contact</a></span>
+    </div>
+</nav>
+<!-- Image bannière -->
+<div class="image-banner">
+    <img src="images/cap1.png" alt="Bannière Crédit d’Afrik">
+</div>
+
+<div class="container">
+
+
+    <div class="box" id="services">
+        <h2>Nos Services</h2>
+
+        <h3>Crédit Personnel</h3>
+        <table>
+            <tr>
+                <th>Montant</th>
+                <th>Durée</th>
+                <th>Taux d’intérêt</th>
+                <th>Total à rembourser</th>
+            </tr>
+            <tr><td>50.000 FCFA</td><td>3 mois</td><td>11.000 FCFA</td><td>61.000 FCFA</td></tr>
+            <tr><td>100.000 FCFA</td><td>4 mois</td><td>21.000 FCFA</td><td>121.000 FCFA</td></tr>
+            <tr><td>250.000 FCFA</td><td>6 mois</td><td>39.000 FCFA</td><td>289.000 FCFA</td></tr>
+            <tr><td>500.000 FCFA</td><td>8 mois</td><td>60.000 FCFA</td><td>560.000 FCFA</td></tr>
+            <tr><td>1.000.000 FCFA</td><td>12 mois</td><td>90.000 FCFA</td><td>1.090.000 FCFA</td></tr>
+        </table>
+
+        <h3>Crédit Entreprise</h3>
+        <table>
+            <tr>
+                <th>Montant</th>
+                <th>Durée</th>
+                <th>Taux d’intérêt</th>
+                <th>Total à rembourser</th>
+            </tr>
+            <tr><td>1.000.000 FCFA</td><td>12 mois</td><td>150.000 FCFA</td><td>1.150.000 FCFA</td></tr>
+            <tr><td>2.000.000 FCFA</td><td>18 mois</td><td>280.000 FCFA</td><td>2.280.000 FCFA</td></tr>
+            <tr><td>3.000.000 FCFA</td><td>24 mois</td><td>420.000 FCFA</td><td>3.420.000 FCFA</td></tr>
+        </table>
+
+        <h3>Plans d’Investissement</h3>
+        <table>
+            <tr>
+                <th>Montant investi</th>
+                <th>Durée</th>
+                <th>Bénéfice estimé</th>
+                <th>Montant total retourné</th>
+            </tr>
+            <tr><td>50.000 FCFA</td><td>3 mois</td><td>10.000 FCFA</td><td>60.000 FCFA</td></tr>
+            <tr><td>100.000 FCFA</td><td>6 mois</td><td>25.000 FCFA</td><td>125.000 FCFA</td></tr>
+            <tr><td>300.000 FCFA</td><td>9 mois</td><td>60.000 FCFA</td><td>360.000 FCFA</td></tr>
+        </table>
+
+    </div>
+<div class="box">
+        <h2>Modalités d’obtention du crédit</h2>
+        <ul>
+            <li>Définir l’objectif du prêt</li>
+            <li>Disposer d’une pièce d’identité valide</li>
+            <li>Justifier un moyen de remboursement du crédit</li>
+            <li>Être capable de payer les frais d’ouverture du compte d’assurance crédit</li>
+        </ul>
+         <h3>Frais d’ouverture du compte d’assurance prêt</h3>
+        <ul>
+            <li>50.000 FCFA à 80.000 FCFA : <strong>3.500 FCFA</strong></li>
+            <li>100.000 FCFA à 400.000 FCFA : <strong>7.500 FCFA</strong></li>
+            <li>500.000 FCFA à 1.000.000 FCFA : <strong>15.000 FCFA</strong></li>
+        </ul>
+    </div>
+<div class="eligibilite-box">
+    <h2>Êtes-vous éligible pour lancer votre procédure ?</h2>
+    <p>Pour lancer votre procédure, vous devez remplir les conditions définies par notre service crédit.</p>
+
+    <div class="eligibilite-buttons">
+        <button onclick="eligibiliteOui()" class="btn-oui">OUI</button>
+        <button onclick="eligibiliteNon()" class="btn-non">NON</button>
+    </div>
+
+    <p id="eligibilite-message" style="margin-top:20px; font-weight:bold; color:#b30000;"></p>
+</div>
+<div>
+<img src="images/capo.png" class="image-bottom-right">
+
+
+</div>
+
+<footer>
+    <p>© 2025 Crédit d’Afrik & Investissement. Tous droits réservés.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Crédit d’Afrik & Investissement - Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <img src="images/logo.png" alt="Logo Crédit d’Afrik" style="width:120px; margin-right:15px;">
+    <div>
+        <h1>CRÉDIT D’AFRIK & INVESTISSEMENT</h1>
+        <p>Investir aujourd’hui, sécuriser demain</p>
+    </div>
+</header>
+
+<nav>
+    <div class="dropdown">
+        <span class="dropbtn"><a href="index.html">Accueil</a></span>
+    </div>
+    <div class="dropdown">
+        <span class="dropbtn"><a href="services.html">Services</a></span>
+    </div>
+    <div class="dropdown">
+        <span class="dropbtn"><a href="contact.html">Contact</a></span>
+    </div>
+</nav>
+<!-- Image bannière -->
+<div class="image-banner">
+    <img src="images/cam.png" alt="Bannière Crédit d’Afrik">
+</div>
+
+<div class="container">
+  <div class="box">
+
+    <h2>Demande de Crédit</h2>
+
+    <form onsubmit="envoyerWhatsApp(); return false;">
+
+        <!-- Nom complet -->
+        <label>Nom complet</label>
+        <input type="text" id="nom" placeholder="Votre nom complet" required>
+
+        <!-- Pièce d'identité -->
+        <label>Pièce d'identité</label>
+        <select id="identite" required>
+            <option value="">-- Sélectionnez votre pièce --</option>
+            <option value="CNI">CNI</option>
+            <option value="Récépissé">Récépissé</option>
+            <option value="Passeport">Passeport</option>
+        </select>
+
+        <!-- Montant du prêt -->
+        <label>Montant du prêt souhaité</label>
+        <input type="number" id="montant" placeholder="Ex: 100000" required>
+
+        <!-- Numéro Mobile Money -->
+        <label>Numéro de compte Mobile Money (MTN ou Orange)</label>
+        <input type="tel" id="mobile" placeholder="Ex: 650000000" required>
+
+        <!-- Contact d'urgence -->
+        <label>Contact d'urgence</label>
+        <input type="tel" id="urgence" placeholder="Numéro à joindre en cas d'urgence" required>
+
+        <!-- Situation matrimoniale -->
+        <label>Situation matrimoniale</label>
+        <select id="situation" required>
+            <option value="">-- Sélectionnez --</option>
+            <option value="Célibataire">Célibataire</option>
+            <option value="Marié(e)">Marié(e)</option>
+            <option value="Divorcé(e)">Divorcé(e)</option>
+            <option value="Veuf(ve)">Veuf(ve)</option>
+        </select>
+
+        <!-- Adresse email -->
+        <label>Adresse email</label>
+        <input type="email" id="email" placeholder="Votre email" required>
+
+        <!-- Informations sur le paiement -->
+        <p class="info-paiement">
+            Veuillez effectuer le versement des frais d'ouverture du compte d'assurance prêt 
+            sur l'un des numéros suivants :<br><br>
+            <strong>Orange Money : 696 35 92 86 (YVES MAGLOIRE)</strong><br>
+            <strong>MTN Mobile Money : 650 78 44 68 (JUSTINE TCHITCHO)</strong>
+        </p>
+
+        <!-- Upload pièce d'identité -->
+        <div class="upload-box">
+            <p><strong>Téléchargez la photo de votre pièce d'identité</strong></p>
+            <input type="file" id="fichier_identite" accept="image/*" required>
+        </div>
+
+        <!-- Upload preuve de versement -->
+        <div class="upload-box">
+            <p><strong>Téléchargez la capture du versement des frais</strong></p>
+            <input type="file" id="fichier_versement" accept="image/*" required>
+        </div>
+
+        <!-- Bouton d'envoi -->
+        <button type="submit">Envoyer ma demande via WhatsApp</button>
+
+    </form>
+  </div>
+</div>
+
+<footer>
+    <p>© 2025 Crédit d’Afrik & Investissement. Tous droits réservés.</p>
+</footer>
+
+<script>
+function envoyerWhatsApp() {
+    var nom = document.getElementById("nom").value;
+    var identite = document.getElementById("identite").value;
+    var montant = document.getElementById("montant").value;
+    var mobile = document.getElementById("mobile").value;
+    var urgence = document.getElementById("urgence").value;
+    var situation = document.getElementById("situation").value;
+    var email = document.getElementById("email").value;
+
+    var message =
+        "DEMANDE DE CRÉDIT %0A%0A" +
+        "Nom : " + nom + "%0A" +
+        "Pièce d'identité : " + identite + "%0A" +
+        "Montant souhaité : " + montant + " FCFA%0A" +
+        "Numéro Mobile Money : " + mobile + "%0A" +
+        "Contact d'urgence : " + urgence + "%0A" +
+        "Situation matrimoniale : " + situation + "%0A" +
+        "Email : " + email + "%0A%0A" +
+        "Les documents ont été ajoutés au formulaire.";
+
+    var numero = "237672717004";
+
+    window.open("https://wa.me/" + 672717004 + "?text=" + message, "_blank");
+}
+</script>
+
+</body>
+</html>

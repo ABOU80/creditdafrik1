@@ -1,0 +1,242 @@
+/* =======================
+   Style global
+======================= */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4fdf4;
+    color: #333;
+}
+
+/* =======================
+   Header
+======================= */
+header {
+    background-color: #1f8f4a;
+    color: white;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+}
+
+header img {
+    width: 120px;
+    margin-right: 15px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p {
+    margin: 5px 0 0 0;
+}
+
+/* =======================
+   Navigation
+======================= */
+nav {
+    background-color: #146b36;
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+}
+
+nav .dropdown {
+    position: relative;
+    margin: 0 25px; /* Espace entre les boutons */
+}
+
+nav .dropbtn {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 12px 20px; /* Agrandit le texte */
+    display: block;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+/* Menu déroulant */
+nav .dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #1f8f4a;
+    min-width: 200px;
+    z-index: 1;
+    border-radius: 5px;
+}
+
+nav .dropdown-content a {
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    display: block;
+}
+
+nav .dropdown-content a:hover {
+    background-color: #0f4e26;
+}
+
+/* Affichage au survol */
+nav .dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* =======================
+   Titres et containers
+======================= */
+h1, h2 {
+    color: #1f8f4a;
+}
+
+.container {
+    padding: 30px;
+}
+
+.box {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+/* =======================
+   Tables
+======================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #1f8f4a;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #1f8f4a;
+    color: white;
+}
+
+/* =======================
+   Footer
+======================= */
+footer {
+    background-color: #146b36;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* =======================
+   Formulaire et inputs
+======================= */
+.box form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.box input,
+.box select {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #1f8f4a;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* Focus sur input et select */
+.box input:focus,
+.box select:focus {
+    border-color: #4dd17b;
+    box-shadow: 0 0 5px #4dd17b;
+    outline: none;
+}
+
+/* Upload-box */
+.upload-box {
+    border: 2px dashed #1f8f4a;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.upload-box:hover {
+    background: rgba(31, 143, 74, 0.1);
+    transform: scale(1.02);
+}
+
+/* Bouton */
+button {
+    background-color: #1f8f4a;
+    color: white;
+    border: none;
+    padding: 12px;
+    margin-top: 20px;
+    width: 100%;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+button:hover {
+    background-color: #146b36;
+    transform: scale(1.03);
+}
+
+/* =======================
+   Infos de paiement
+======================= */
+.info-paiement {
+    background: rgba(31, 143, 74, 0.1);
+    padding: 15px;
+    border-radius: 5px;
+    margin-top: 15px;
+    color: #146b36;
+}
+
+/* =======================
+   Images
+======================= */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* =======================
+   Texte centré
+======================= */
+.text-center {
+    text-align: center;
+}
+
+/* =======================
+   Responsive
+======================= */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+    }
+
+    nav .dropdown {
+        margin: 10px 0;
+    }
+
+    .box {
+        padding: 15px;
+    }
+}
